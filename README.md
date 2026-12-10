@@ -1,5 +1,5 @@
 # GraphRAG Knowledge-Graph QA System
-
+**Live demo:** https://graphrag-app-system.streamlit.app
 A question-answering system that turns Wikipedia articles into a **Neo4j knowledge graph** and answers questions by traversing it (GraphRAG). It is benchmarked against a plain **vector-RAG** baseline (ChromaDB) on a hand-verified question set.
 
 Built with Python, Neo4j (Cypher), ChromaDB and the Google Gemini API, using free-tier tools only.
